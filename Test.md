@@ -8,7 +8,7 @@ Dans un terminal, se positionner à la racine du projet, puis lancer ces command
 $ cd ./bindist/bin 
 $ app -i samples/NomsPrenoms.csv
 ```
-Si la commande réussie, vous devais voir apparaître les lignes suivantes : 
+Si la commande réussie, vous devez voir apparaître les lignes suivantes : 
 *Hello AUBRY RODOLPHE !*
 *Hello CALLEY NICOLAS !*
 *Hello CANTE BENOIT !*
@@ -18,8 +18,10 @@ Si la commande réussie, vous devais voir apparaître les lignes suivantes :
 ### Création de son propre fichier *.csv* :  
 Commencer par créer votre fichier *.csv*, formaté de cette façon :  
 ```
-nom1;prénom1  
-nom2;prénom2  
+nom1;prénom1
+
+nom2;prénom2
+
 nom3;prénom3  
 ```
 Puis mettre ce fichier dans le dossier *samples* situé à la racine du projet.  
