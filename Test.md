@@ -15,14 +15,14 @@ Si la commande réussie, vous devais voir apparaître les lignes suivantes :
 *Hello CLADT LAURENE !*
 ...
 
-### Création de son propre fichier *.csv* : 
-Commencer par créer votre fichier *.csv*, formaté de cette façon : 
+### Création de son propre fichier *.csv* :  
+Commencer par créer votre fichier *.csv*, formaté de cette façon :  
 ```
-nom1;prénom1
-nom2;prénom2
-nom3;prénom3
+nom1;prénom1  
+nom2;prénom2  
+nom3;prénom3  
 ```
-Puis mettre ce fichier dans le dossier *samples* situé à la racine du projet.
+Puis mettre ce fichier dans le dossier *samples* situé à la racine du projet.  
 Enfin, suivre la démarche précédente en remplaçant le nom du fichier *.csv*.
 
 ### Les cas d'erreurs, messages retournés : 
